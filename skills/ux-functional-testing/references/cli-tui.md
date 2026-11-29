@@ -9,6 +9,23 @@ SHOULD apply [CLI Guidelines](https://clig.dev/) as conventions.
 MUST preserve explicit product contracts when conventions differ.
 MUST label convention-based concerns accordingly.
 
+### Walk a CLI workflow
+
+SHOULD start with a task in the user's words and follow it through the installed CLI when available.
+Use the product contract for expected behaviour and shell conventions as prompts for usability inspection.
+
+Use a disposable project for this example with the fictional `docpack` CLI.
+The task is to create a handbook bundle and verify that it matches the current source files.
+
+1. **Discovery.** Start with the task and the executable name. Follow `docpack --help` and subcommand help to find how to build and check a bundle. Record any command, option, or term you had to guess or look up elsewhere.
+2. **Handoff.** Build a bundle and pass the reported artifact path to the check command. Verify that the output makes clear which project and bundle were used, what each command established, and what action is available next.
+3. **Recovery.** Edit a source file and check the old bundle. If the contract requires freshness, verify that the diagnostic identifies the mismatch and explains how to recover. Follow that guidance, check the replacement bundle, and verify that recovery preserved the edited source files.
+4. **Scripted use.** Repeat the build and check in a fresh fixture without a TTY and with stdin closed. Where structured output is supported, parse stdout with an intended consumer. Verify that both commands terminate as documented and that exit status, reported outcome, and resulting files agree.
+
+SHOULD record whether the advertised recovery worked and where the evaluator needed outside knowledge.
+MUST require participant evidence for claims about what users understand or can complete.
+SHOULD use [workflow enforcement](workflow-enforcement.md) for detailed checks of prerequisites and artifact selection.
+
 ## Select and execute cases
 
 | Area | Required checks when relevant |
