@@ -68,6 +68,10 @@ MUST classify findings as functional defects, accessibility barriers, heuristic 
 MUST distinguish confirmed observations, intermittent observations, and hypotheses.
 MUST state uncertainty about causes, expectations, and reproduction.
 
+For usability findings, MUST record the exact cue, required choice, or feedback observed at the affected step. Cite the applicable heuristic or convention when it supports the expectation. Distinguish observed behaviour from predicted user impact.
+SHOULD record the observed states that expose the issue and whether the friction recurs on later uses. Label estimated user exposure or recurrence as an estimate and state the basis.
+For web accessibility findings, MUST record the input method or assistive technology used, when applicable. Cite the WCAG version and success criterion when the evidence supports the mapping.
+
 MUST use project severity definitions when available.
 Otherwise, SHOULD apply these defaults:
 

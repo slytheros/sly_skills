@@ -14,6 +14,13 @@ MUST label convention-based concerns accordingly.
 SHOULD start with a task in the user's words and follow it through the installed CLI when available.
 Use the product contract for expected behaviour and shell conventions as prompts for usability inspection.
 
+For each primary CLI task, SHOULD record what the intended user already knows and try the simplest documented invocation.
+Even when the invocation succeeds, SHOULD examine every required value and choice, including names or modes introduced by the CLI.
+Check whether each input expresses the user's goal, resolves real ambiguity, or could be safely inferred from information already supplied.
+Check whether option names describe what the user supplies and whether the help shows the common invocation.
+For proposed defaults, check ambiguity, collisions, and consequential effects. Keep explicit choices or overrides where they matter.
+See the [worked usability finding](usability-inspection.md#worked-cli-finding) for an example.
+
 Use a disposable project for this example with the fictional `docpack` CLI.
 The task is to create a handbook bundle and verify that it matches the current source files.
 

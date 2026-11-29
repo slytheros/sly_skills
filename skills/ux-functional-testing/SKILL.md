@@ -14,8 +14,9 @@ MUST NOT install a preferred framework merely to follow this skill.
 
 ## Establish the contract and execution boundary
 
-MUST inspect project instructions, requirements, interface documentation, relevant tests, supported environments, and launch/reset commands.
+MUST inspect project instructions, requirements, interface documentation, supported environments, and launch/reset commands.
 MUST identify users, primary tasks, data lifecycle, dependencies, and available tools.
+MUST inspect relevant tests. For selected first-use or unfamiliar recovery tasks, capture discovery cues from the intended user's starting point before consulting tests, implementation, or other material that reveals the path and would be unavailable to that user. Review project instructions and establish the execution boundary before interacting with the product.
 MUST separate explicit requirements, platform conventions, and inferred expectations.
 MUST NOT use current implementation behaviour as the sole correctness criterion.
 SHOULD check existing test expectations for shared implementation mistakes.
@@ -108,7 +109,8 @@ SHOULD apply [Playwright's reliability principles](https://playwright.dev/docs/b
 
 MUST inspect discoverability, feedback, terminology, consistency, user control, error prevention, and recovery in selected tasks.
 MUST connect usability concerns to a concrete task, state, and user impact.
-SHOULD use [Nielsen's heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) as inspection prompts.
+SHOULD follow the [usability inspection reference](references/usability-inspection.md) to apply Nielsen's heuristics to selected journeys.
+SHOULD use a cognitive walkthrough when first-time use or unfamiliar recovery matters.
 MUST require [participant evidence](https://www.nngroup.com/articles/usability-testing-101/) for claims about actual users' comprehension, preferences, or success rates.
 
 SHOULD combine available automated accessibility checks with relevant keyboard, focus, text scaling, zoom, and assistive-technology checks.
